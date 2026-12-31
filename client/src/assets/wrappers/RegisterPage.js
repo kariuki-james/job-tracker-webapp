@@ -4,7 +4,8 @@ const Wrapper = styled.section`
   display: grid;
   align-items: center;
   .logo {
-    display: block;
+    display: flex;
+    width: fit-content;
     margin: 0 auto;
     margin-bottom: 1.38rem;
   }

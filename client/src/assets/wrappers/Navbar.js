@@ -7,9 +7,16 @@ const Wrapper = styled.nav`
   justify-content: center;
   box-shadow: 0 1px 0px 0px rgba(0, 0, 0, 0.1);
   .logo {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    width: 100px;
+    width: auto;
+  }
+  .logo-mark {
+    width: 1.85rem;
+    height: 1.85rem;
+  }
+  .logo-word {
+    font-size: 1.4rem;
   }
   .nav-center {
     display: flex;
