@@ -1,4 +1,4 @@
-require('dotenv').config()
+require('dotenv').config({ quiet: true })
 
 const connectDB = require('./db/connect')
 const jobs = require('./models/Job')

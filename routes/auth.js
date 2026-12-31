@@ -7,7 +7,8 @@ const rateLimiter = require('express-rate-limit')
 
 const apiLimiter = rateLimiter({
   windowMs: 15 * 60 * 1000,
-  max: 10,
+  limit: 10,
+  standardHeaders: 'draft-8',
   message: {
     msg: 'Too many trials, try after 15 minutes.',
   },
