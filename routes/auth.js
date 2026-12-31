@@ -3,9 +3,9 @@ const router = express.Router()
 const authenticateUser = require('../middleware/authentication')
 const testUser = require('../middleware/test-user')
 const { register, login, updateUser } = require('../controllers/auth')
-const rateLimiter = require('express-rate-limit')
+const { rateLimit } = require('express-rate-limit')
 
-const apiLimiter = rateLimiter({
+const apiLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 10,
   standardHeaders: 'draft-8',
