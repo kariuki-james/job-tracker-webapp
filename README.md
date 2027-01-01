@@ -1,6 +1,6 @@
 # Job Tracker Web App
 
-Job Tracker Web App is a full-stack job application tracker for organizing applications, interviews, and offers in one workspace. It pairs a React single-page client with an Express REST API and MongoDB, combining JWT authentication, per-user job pipelines, and application statistics. The primary engineering goal is a secure, well-structured full-stack workflow that is simple to run and extend while practicing modern client architecture and API design.
+KaziTrack is a full-stack job application tracker for organizing applications, interviews, and offers in one workspace. It pairs a React single-page client with an Express REST API and MongoDB, combining JWT authentication, per-user job pipelines, and application statistics. The primary engineering goal is a secure, well-structured full-stack workflow that is simple to run and extend while practicing modern client architecture and API design.
 
 ## Architecture
 
