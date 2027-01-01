@@ -1,6 +1,6 @@
-# Weraku Client
+# KaziTrack Client
 
-React + Vite frontend for Weraku, a job application tracker.
+React + Vite frontend for KaziTrack, a job application tracker.
 
 For full project documentation, architecture, and local setup, see the [root README](../README.md).
 

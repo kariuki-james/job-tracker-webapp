@@ -10,14 +10,13 @@ const Logo = () => {
         focusable='false'
       >
         <path
-          d='M6 11L14.5 33L22 18'
+          d='M13 9V35'
           stroke='var(--primary-900)'
           strokeWidth='6'
           strokeLinecap='round'
-          strokeLinejoin='round'
         />
         <path
-          d='M22 18L29.5 33L38 11'
+          d='M31 9L15 22L32 35'
           stroke='var(--primary-500)'
           strokeWidth='6'
           strokeLinecap='round'
@@ -25,7 +24,7 @@ const Logo = () => {
         />
       </svg>
       <span className='logo-word'>
-        wera<span>ku</span>
+        kazi<span>track</span>
       </span>
     </span>
   );

@@ -80,7 +80,7 @@ const Landing = () => {
               <span>Land the right role.</span>
             </h1>
             <p className='hero-text'>
-              Weraku gives your job search a clear home. Keep every application,
+              KaziTrack gives your job search a clear home. Keep every application,
               interview, and follow-up moving forward without the chaos.
             </p>
             <div className='hero-actions'>
@@ -102,7 +102,7 @@ const Landing = () => {
           <div
             className='hero-visual'
             role='img'
-            aria-label='Preview of the Weraku dashboard showing tracked job applications'
+            aria-label='Preview of the KaziTrack dashboard showing tracked job applications'
           >
             <div className='visual-glow' aria-hidden='true' />
             <div className='preview-card'>
@@ -180,7 +180,7 @@ const Landing = () => {
 
       <footer className='landing-footer container'>
         <span>
-          <strong>Weraku</strong> — keep your search moving.
+          <strong>KaziTrack</strong> — keep your search moving.
         </span>
         <span className='footer-note'>
           <FaCheckCircle aria-hidden='true' /> Built for focused job tracking
